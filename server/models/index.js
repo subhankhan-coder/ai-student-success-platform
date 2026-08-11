@@ -1,0 +1,16 @@
+module.exports = {
+  User: require('./User'),
+  Student: require('./Student'),
+  Faculty: require('./Faculty'),
+  Advisor: require('./Advisor'),
+  Course: require('./Course'),
+  Assignment: require('./Assignment'),
+  Attendance: require('./Attendance'),
+  Notification: require('./Notification'),
+  StudyPlan: require('./StudyPlan'),
+  Performance: require('./Performance'),
+  RiskPrediction: require('./RiskPrediction'),
+  Certificate: require('./Certificate'),
+  AdvisorNote: require('./AdvisorNote'),
+  Meeting: require('./Meeting'),
+};
